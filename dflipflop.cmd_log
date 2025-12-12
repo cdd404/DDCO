@@ -1,0 +1,3 @@
+vhdtdtfi -lib work E:/ddco002/dflipflop.v -lang verilog -prj ddco002 -o dflipflop.spl -module dflipflop -template C:/Xilinx/14.7/ISE_DS/ISE//data/splveri.tft -deleteonerror 
+spl2sym -intstyle ise -family spartan6 dflipflop.spl E:/ddco002/dflipflop.sym 
+vhdtdtfi -lang verilog -prj ddco002 -o E:/ddco002/dflipflop.tfi -lib work E:/ddco002//dflipflop.v -module dflipflop -template C:/Xilinx/14.7/ISE_DS/ISE//data/tfi.tft -deleteonerror 

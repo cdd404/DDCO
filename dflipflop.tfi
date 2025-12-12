@@ -1,0 +1,13 @@
+
+
+
+// Instantiate the module
+dflipflop instance_name (
+    .d(d), 
+    .reset(reset), 
+    .clk(clk), 
+    .q(q), 
+    .qb(qb)
+    );
+
+

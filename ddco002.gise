@@ -1,0 +1,181 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<generated_project xmlns="http://www.xilinx.com/XMLSchema" xmlns:xil_pn="http://www.xilinx.com/XMLSchema">
+
+  <!--                                                          -->
+
+  <!--             For tool use only. Do not edit.              -->
+
+  <!--                                                          -->
+
+  <!-- ProjectNavigator created generated project file.         -->
+
+  <!-- For use in tracking generated file and other information -->
+
+  <!-- allowing preservation of process status.                 -->
+
+  <!--                                                          -->
+
+  <!-- Copyright (c) 1995-2013 Xilinx, Inc.  All rights reserved. -->
+
+  <version xmlns="http://www.xilinx.com/XMLSchema">11.1</version>
+
+  <sourceproject xmlns="http://www.xilinx.com/XMLSchema" xil_pn:fileType="FILE_XISE" xil_pn:name="ddco002.xise"/>
+
+  <files xmlns="http://www.xilinx.com/XMLSchema">
+    <file xil_pn:branch="BehavioralSim" xil_pn:fileType="FILE_ISIM_EXE" xil_pn:name="SRflipfloptff_isim_beh.exe"/>
+    <file xil_pn:fileType="FILE_XST_PROJECT" xil_pn:name="SRflipfloptff_stx_beh.prj"/>
+    <file xil_pn:fileType="FILE_XMSGS" xil_pn:name="_xmsgs/xst.xmsgs"/>
+    <file xil_pn:branch="BehavioralSim" xil_pn:fileType="FILE_ISIM_EXE" xil_pn:name="andbehatff_isim_beh.exe"/>
+    <file xil_pn:fileType="FILE_XST_PROJECT" xil_pn:name="andbehatff_stx_beh.prj"/>
+    <file xil_pn:branch="BehavioralSim" xil_pn:fileType="FILE_ISIM_EXE" xil_pn:name="bcdaddertff_isim_beh.exe"/>
+    <file xil_pn:fileType="FILE_XST_PROJECT" xil_pn:name="bcdaddertff_stx_beh.prj"/>
+    <file xil_pn:branch="BehavioralSim" xil_pn:fileType="FILE_ISIM_EXE" xil_pn:name="demux2tff_isim_beh.exe"/>
+    <file xil_pn:fileType="FILE_XST_PROJECT" xil_pn:name="demux2tff_stx_beh.prj"/>
+    <file xil_pn:branch="BehavioralSim" xil_pn:fileType="FILE_ISIM_EXE" xil_pn:name="demux4tff_isim_beh.exe"/>
+    <file xil_pn:fileType="FILE_XST_PROJECT" xil_pn:name="demux4tff_stx_beh.prj"/>
+    <file xil_pn:fileType="FILE_XST_PROJECT" xil_pn:name="dflipflop.prj"/>
+    <file xil_pn:fileType="FILE_SPL" xil_pn:name="dflipflop.spl"/>
+    <file xil_pn:fileType="FILE_XST_STX" xil_pn:name="dflipflop.stx"/>
+    <file xil_pn:fileType="FILE_SYMBOL" xil_pn:name="dflipflop.sym" xil_pn:origination="imported"/>
+    <file xil_pn:fileType="FILE_VERILOG_INSTTEMPLATE" xil_pn:name="dflipflop.tfi"/>
+    <file xil_pn:fileType="FILE_XST" xil_pn:name="dflipflop.xst"/>
+    <file xil_pn:fileType="FILE_XST_PROJECT" xil_pn:name="dflipfloptff_stx_beh.prj"/>
+    <file xil_pn:fileType="FILE_XST_PROJECT" xil_pn:name="fulladd_stx_beh.prj"/>
+    <file xil_pn:branch="BehavioralSim" xil_pn:fileType="FILE_ISIM_EXE" xil_pn:name="fulladdertff_isim_beh.exe"/>
+    <file xil_pn:fileType="FILE_XST_PROJECT" xil_pn:name="fulladdertff_stx_beh.prj"/>
+    <file xil_pn:branch="BehavioralSim" xil_pn:fileType="FILE_ISIM_EXE" xil_pn:name="fullsubtff_isim_beh.exe"/>
+    <file xil_pn:fileType="FILE_XST_PROJECT" xil_pn:name="fullsubtff_stx_beh.prj"/>
+    <file xil_pn:fileType="FILE_LOG" xil_pn:name="fuse.log"/>
+    <file xil_pn:branch="BehavioralSim" xil_pn:fileType="FILE_ISIM_EXE" xil_pn:name="halfaddtff_isim_beh.exe"/>
+    <file xil_pn:fileType="FILE_XST_PROJECT" xil_pn:name="halfaddtff_stx_beh.prj"/>
+    <file xil_pn:branch="BehavioralSim" xil_pn:fileType="FILE_ISIM_EXE" xil_pn:name="halfsubtff_isim_beh.exe"/>
+    <file xil_pn:fileType="FILE_XST_PROJECT" xil_pn:name="halfsubtff_stx_beh.prj"/>
+    <file xil_pn:fileType="FILE_DIRECTORY" xil_pn:name="isim"/>
+    <file xil_pn:branch="BehavioralSim" xil_pn:fileType="FILE_CMD" xil_pn:name="isim.cmd"/>
+    <file xil_pn:branch="BehavioralSim" xil_pn:fileType="FILE_LOG" xil_pn:name="isim.log"/>
+    <file xil_pn:fileType="FILE_XST_PROJECT" xil_pn:name="jkfftff_beh.prj"/>
+    <file xil_pn:branch="BehavioralSim" xil_pn:fileType="FILE_ISIM_EXE" xil_pn:name="jkfftff_isim_beh.exe"/>
+    <file xil_pn:fileType="FILE_ISIM_MISC" xil_pn:name="jkfftff_isim_beh.wdb"/>
+    <file xil_pn:fileType="FILE_XST_PROJECT" xil_pn:name="jkfftff_stx_beh.prj"/>
+    <file xil_pn:branch="BehavioralSim" xil_pn:fileType="FILE_ISIM_EXE" xil_pn:name="mux2tff_isim_beh.exe"/>
+    <file xil_pn:fileType="FILE_XST_PROJECT" xil_pn:name="mux2tff_stx_beh.prj"/>
+    <file xil_pn:branch="BehavioralSim" xil_pn:fileType="FILE_ISIM_EXE" xil_pn:name="mux4tff_isim_beh.exe"/>
+    <file xil_pn:fileType="FILE_XST_PROJECT" xil_pn:name="mux4tff_stx_beh.prj"/>
+    <file xil_pn:branch="BehavioralSim" xil_pn:fileType="FILE_ISIM_EXE" xil_pn:name="mux8tff_isim_beh.exe"/>
+    <file xil_pn:fileType="FILE_XST_PROJECT" xil_pn:name="mux8tff_stx_beh.prj"/>
+    <file xil_pn:branch="BehavioralSim" xil_pn:fileType="FILE_INI" xil_pn:name="xilinxsim.ini"/>
+    <file xil_pn:fileType="FILE_DIRECTORY" xil_pn:name="xst"/>
+  </files>
+
+  <transforms xmlns="http://www.xilinx.com/XMLSchema">
+    <transform xil_pn:end_ts="1765512394" xil_pn:name="TRAN_copyInitialToAbstractSimulation" xil_pn:start_ts="1765512394">
+      <status xil_pn:value="SuccessfullyRun"/>
+      <status xil_pn:value="ReadyToRun"/>
+    </transform>
+    <transform xil_pn:end_ts="1765517118" xil_pn:in_ck="-4491098769484636000" xil_pn:name="TRAN_copyAbstractToPostAbstractSimulation" xil_pn:start_ts="1765517118">
+      <status xil_pn:value="SuccessfullyRun"/>
+      <status xil_pn:value="ReadyToRun"/>
+      <outfile xil_pn:name="SRflipflop.v"/>
+      <outfile xil_pn:name="SRflipfloptff.v"/>
+      <outfile xil_pn:name="andbeha.v"/>
+      <outfile xil_pn:name="andbehatff.v"/>
+      <outfile xil_pn:name="bcdadder.v"/>
+      <outfile xil_pn:name="bcdaddertff.v"/>
+      <outfile xil_pn:name="demux2.v"/>
+      <outfile xil_pn:name="demux2tff.v"/>
+      <outfile xil_pn:name="demux4.v"/>
+      <outfile xil_pn:name="demux4tff.v"/>
+      <outfile xil_pn:name="dflipflop.v"/>
+      <outfile xil_pn:name="dflipfloptff.v"/>
+      <outfile xil_pn:name="fulladd.v"/>
+      <outfile xil_pn:name="fulladdtff.v"/>
+      <outfile xil_pn:name="fullsub.v"/>
+      <outfile xil_pn:name="fullsubtff.v"/>
+      <outfile xil_pn:name="halfadd.v"/>
+      <outfile xil_pn:name="halfaddtff.v"/>
+      <outfile xil_pn:name="halfsub.v"/>
+      <outfile xil_pn:name="halfsubtff.v"/>
+      <outfile xil_pn:name="jkff.v"/>
+      <outfile xil_pn:name="jkfftff.v"/>
+      <outfile xil_pn:name="mux2.v"/>
+      <outfile xil_pn:name="mux2tff.v"/>
+      <outfile xil_pn:name="mux4.v"/>
+      <outfile xil_pn:name="mux4tff.v"/>
+      <outfile xil_pn:name="mux8.v"/>
+      <outfile xil_pn:name="mux8tff.v"/>
+    </transform>
+    <transform xil_pn:end_ts="1765516908" xil_pn:name="TRAN_xawsToSimhdl" xil_pn:prop_ck="7981995315679155416" xil_pn:start_ts="1765516908">
+      <status xil_pn:value="SuccessfullyRun"/>
+      <status xil_pn:value="ReadyToRun"/>
+      <status xil_pn:value="OutOfDateForProperties"/>
+    </transform>
+    <transform xil_pn:end_ts="1765516908" xil_pn:name="TRAN_schematicsToHdlSim" xil_pn:prop_ck="-6959244869028275050" xil_pn:start_ts="1765516908">
+      <status xil_pn:value="SuccessfullyRun"/>
+      <status xil_pn:value="ReadyToRun"/>
+      <status xil_pn:value="OutOfDateForProperties"/>
+    </transform>
+    <transform xil_pn:end_ts="1765512800" xil_pn:name="TRAN_regenerateCoresSim" xil_pn:prop_ck="2519013991602512770" xil_pn:start_ts="1765512800">
+      <status xil_pn:value="SuccessfullyRun"/>
+      <status xil_pn:value="ReadyToRun"/>
+    </transform>
+    <transform xil_pn:end_ts="1765516908" xil_pn:in_ck="3735998330436734744" xil_pn:name="TRAN_copyPostAbstractToPreSimulation" xil_pn:start_ts="1765516908">
+      <status xil_pn:value="SuccessfullyRun"/>
+      <status xil_pn:value="ReadyToRun"/>
+      <status xil_pn:value="OutOfDateForInputs"/>
+      <status xil_pn:value="OutOfDateForPredecessor"/>
+      <status xil_pn:value="InputAdded"/>
+      <outfile xil_pn:name="SRflipflop.v"/>
+      <outfile xil_pn:name="SRflipfloptff.v"/>
+      <outfile xil_pn:name="andbeha.v"/>
+      <outfile xil_pn:name="andbehatff.v"/>
+      <outfile xil_pn:name="bcdadder.v"/>
+      <outfile xil_pn:name="bcdaddertff.v"/>
+      <outfile xil_pn:name="demux2.v"/>
+      <outfile xil_pn:name="demux2tff.v"/>
+      <outfile xil_pn:name="demux4.v"/>
+      <outfile xil_pn:name="demux4tff.v"/>
+      <outfile xil_pn:name="fulladd.v"/>
+      <outfile xil_pn:name="fulladdtff.v"/>
+      <outfile xil_pn:name="fullsub.v"/>
+      <outfile xil_pn:name="fullsubtff.v"/>
+      <outfile xil_pn:name="halfadd.v"/>
+      <outfile xil_pn:name="halfaddtff.v"/>
+      <outfile xil_pn:name="halfsub.v"/>
+      <outfile xil_pn:name="halfsubtff.v"/>
+      <outfile xil_pn:name="jkff.v"/>
+      <outfile xil_pn:name="jkfftff.v"/>
+      <outfile xil_pn:name="mux2.v"/>
+      <outfile xil_pn:name="mux2tff.v"/>
+      <outfile xil_pn:name="mux4.v"/>
+      <outfile xil_pn:name="mux4tff.v"/>
+      <outfile xil_pn:name="mux8.v"/>
+      <outfile xil_pn:name="mux8tff.v"/>
+    </transform>
+    <transform xil_pn:end_ts="1765516910" xil_pn:in_ck="3735998330436734744" xil_pn:name="TRAN_ISimulateBehavioralModelRunFuse" xil_pn:prop_ck="-7508468114484075729" xil_pn:start_ts="1765516908">
+      <status xil_pn:value="SuccessfullyRun"/>
+      <status xil_pn:value="ReadyToRun"/>
+      <status xil_pn:value="OutOfDateForProperties"/>
+      <status xil_pn:value="OutOfDateForPredecessor"/>
+      <status xil_pn:value="OutOfDateForOutputs"/>
+      <status xil_pn:value="OutputChanged"/>
+      <outfile xil_pn:name="fuse.log"/>
+      <outfile xil_pn:name="isim"/>
+      <outfile xil_pn:name="isim.log"/>
+      <outfile xil_pn:name="jkfftff_beh.prj"/>
+      <outfile xil_pn:name="jkfftff_isim_beh.exe"/>
+      <outfile xil_pn:name="xilinxsim.ini"/>
+    </transform>
+    <transform xil_pn:end_ts="1765516910" xil_pn:in_ck="-7544365126301431262" xil_pn:name="TRAN_ISimulateBehavioralModel" xil_pn:prop_ck="-8053119444039416846" xil_pn:start_ts="1765516910">
+      <status xil_pn:value="SuccessfullyRun"/>
+      <status xil_pn:value="ReadyToRun"/>
+      <status xil_pn:value="OutOfDateForProperties"/>
+      <status xil_pn:value="OutOfDateForPredecessor"/>
+      <status xil_pn:value="OutOfDateForOutputs"/>
+      <status xil_pn:value="OutputChanged"/>
+      <outfile xil_pn:name="isim.cmd"/>
+      <outfile xil_pn:name="isim.log"/>
+      <outfile xil_pn:name="jkfftff_isim_beh.wdb"/>
+    </transform>
+  </transforms>
+
+</generated_project>

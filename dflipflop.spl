@@ -1,0 +1,11 @@
+[Inputs]
+d
+reset
+clk
+[Outputs]
+q
+qb
+[BiDir]
+[ATTRIBUTES]
+VeriModel dflipflop
+

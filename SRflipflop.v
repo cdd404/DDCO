@@ -1,0 +1,40 @@
+// Code your design here
+`timescale 1ns / 1ps
+
+module SRflipflop(
+    input S,
+    input R,
+    input reset,
+    input clk,
+    output reg q,
+    output reg qb
+);
+
+    always @(posedge clk or posedge reset) begin
+        if (reset) begin
+            q  <= 1'b0;
+            qb <= 1'b1;
+        end else begin
+            case ({S,R})
+                2'b00: begin
+                    // No change
+                    q  <= q;
+                    qb <= qb;
+                end
+                2'b01: begin
+                    q  <= 1'b0;
+                    qb <= 1'b1;
+                end
+                2'b10: begin
+                    q  <= 1'b1;
+                    qb <= 1'b0;
+                end
+                2'b11: begin
+                    q  <= 1'bx;   // invalid state
+                    qb <= 1'bx;
+                end
+            endcase
+        end
+    end
+
+endmodule

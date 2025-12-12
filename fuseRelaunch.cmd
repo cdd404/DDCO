@@ -1,0 +1,1 @@
+-intstyle "ise" -incremental -lib "unisims_ver" -lib "unimacro_ver" -lib "xilinxcorelib_ver" -lib "secureip" -o "E:/ddco002/dflipfloptff_isim_beh.exe" -prj "E:/ddco002/dflipfloptff_beh.prj" "work.dflipfloptff" "work.glbl" 
